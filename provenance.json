@@ -1,5 +1,5 @@
 {
-  "upstreamCommit": "a04cff9337e3fa8df5cacca747bfd4a507eeef34",
+  "upstreamCommit": "73d6e93af1cd0878657f9c622405c3f95d51563f",
   "hashAlgo": "sha256",
   "trees": {
     "curator/agonara-api-access": "8c9b1ca6b746af67458393e3ee0a3c958f22a3d298353bbde986a21c810ae44f",
